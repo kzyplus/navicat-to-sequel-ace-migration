@@ -1,0 +1,7 @@
+# このフォルダについて / About this folder
+
+このフォルダはSequel Aceの既存データをバックアップするために使用します。
+バックアップファイルには機密情報が含まれるため、Gitから除外されます。
+
+This folder is used to backup existing Sequel Ace data.
+Backup files contain sensitive information and are excluded from Git.

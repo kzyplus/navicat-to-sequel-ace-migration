@@ -1,0 +1,39 @@
+# 個人の接続情報とパスワード
+connections.ncx
+*.ncx
+navicat-passwords.txt
+*-passwords.txt
+
+# 入出力ファイル（フォルダ自体は残す）
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+backup/*
+!backup/.gitkeep
+
+# 外部ツール（Docker内でクローン）
+navicat-decrypt/
+how-does-navicat-encrypt-password/
+
+# Python関連（使用しない）
+*.pyc
+__pycache__/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Sequel Ace関連
+*.plist
+
+# エディタ
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ログファイル
+*.log
